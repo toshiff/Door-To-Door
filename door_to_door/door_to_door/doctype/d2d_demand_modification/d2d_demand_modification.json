@@ -1,0 +1,314 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2025-01-23 13:09:00.936907",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "search_tab",
+  "consumer_detail_section",
+  "ulb",
+  "ward",
+  "column_break_ijlw",
+  "d2d_id",
+  "colony",
+  "column_break_muzv",
+  "old_id",
+  "address",
+  "column_break_wusu",
+  "zone",
+  "consumer_name",
+  "section_break_dirc",
+  "add_demand",
+  "column_break_mdnh",
+  "delete_demand",
+  "add_demand_section",
+  "table_cgdf",
+  "demand_list_section",
+  "demand_list",
+  "comment_section",
+  "remark",
+  "attach_document_section",
+  "attach_document",
+  "column_break_qhmd",
+  "column_break_jlhl",
+  "d_attach_document",
+  "amended_from",
+  "door_to_door_id",
+  "naming_series",
+  "section_break_fvfq",
+  "column_break_eqxd",
+  "column_break_vdnv",
+  "column_break_wkrk",
+  "column_break_cjds",
+  "column_break_asug",
+  "add_demand_button",
+  "delete_demand_button"
+ ],
+ "fields": [
+  {
+   "fieldname": "search_tab",
+   "fieldtype": "Tab Break",
+   "label": "Search"
+  },
+  {
+   "fieldname": "consumer_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Consumer Details"
+  },
+  {
+   "columns": 1,
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ijlw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 2,
+   "fieldname": "d2d_id",
+   "fieldtype": "Data",
+   "label": "Door To Door ID",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "colony",
+   "fieldtype": "Data",
+   "label": "Colony",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_muzv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "old_id",
+   "fieldtype": "Data",
+   "label": "Old D2D ID",
+   "read_only": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_wusu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone",
+   "read_only": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "consumer_name",
+   "fieldtype": "Data",
+   "label": "Consumer Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_dirc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "add_demand",
+   "fieldtype": "Check",
+   "label": "Add Demand"
+  },
+  {
+   "columns": 1,
+   "fieldname": "column_break_mdnh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "delete_demand",
+   "fieldtype": "Check",
+   "label": "Delete Demand"
+  },
+  {
+   "depends_on": "eval:doc.add_demand==1;",
+   "fieldname": "add_demand_section",
+   "fieldtype": "Section Break",
+   "label": "Add Demand"
+  },
+  {
+   "fieldname": "table_cgdf",
+   "fieldtype": "Table",
+   "options": "Add Demand Modification List"
+  },
+  {
+   "depends_on": "eval:doc.delete_demand==1",
+   "fieldname": "demand_list_section",
+   "fieldtype": "Section Break",
+   "label": "Delete Demand"
+  },
+  {
+   "depends_on": "delete_demand",
+   "fieldname": "demand_list",
+   "fieldtype": "Table",
+   "options": "Add Demand Modification List"
+  },
+  {
+   "fieldname": "comment_section",
+   "fieldtype": "Section Break",
+   "label": "Comments"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Remark",
+   "reqd": 1
+  },
+  {
+   "fieldname": "attach_document_section",
+   "fieldtype": "Section Break",
+   "label": "Attachment"
+  },
+  {
+   "description": "<div style=\"color: red; font-weight: bold;\">Supported Formats: .jpg, .png, .svg, .pdf | Max File Size: 10MB</div>",
+   "fieldname": "attach_document",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Other Documents",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_qhmd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_jlhl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.delete_demand==1",
+   "fieldname": "d_attach_document",
+   "fieldtype": "Section Break",
+   "label": "Attach Document"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "D2D Demand Modification",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "door_to_door_id",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Door to Door ID",
+   "read_only": 1
+  },
+  {
+   "default": "DMND-",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "series",
+   "options": "DMND-"
+  },
+  {
+   "fieldname": "section_break_fvfq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_eqxd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_vdnv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_wkrk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_cjds",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_asug",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "add_demand",
+   "fieldname": "add_demand_button",
+   "fieldtype": "Button",
+   "label": "Add Demand"
+  },
+  {
+   "depends_on": "delete_demand",
+   "fieldname": "delete_demand_button",
+   "fieldtype": "Button",
+   "label": "Delete Demand"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-01-23 13:09:00.936907",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Demand Modification",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D HOD",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D CMO",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D Administrator",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

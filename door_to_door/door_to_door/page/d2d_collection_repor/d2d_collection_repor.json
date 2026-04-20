@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2025-01-09 14:57:41.010546",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-01-09 14:57:41.010546",
+ "modified_by": "Administrator",
+ "module": "door_to_door",
+ "name": "d2d-collection-repor",
+ "owner": "Administrator",
+ "page_name": "d2d-collection-repor",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "D2D Collection Report"
+}

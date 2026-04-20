@@ -1,0 +1,29 @@
+{
+ "content": null,
+ "creation": "2024-09-17 16:45:19.525993",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 8,
+ "modified": "2024-11-21 16:08:51.590461",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "d2d-search-update-co",
+ "owner": "Administrator",
+ "page_name": "d2d-search-update-co",
+ "roles": [
+  {
+   "role": "D2D Administrator"
+  },
+  {
+   "role": "D2D CMO"
+  },
+  {
+   "role": "D2D HOD"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Update in Door to Door Connection Details"
+}

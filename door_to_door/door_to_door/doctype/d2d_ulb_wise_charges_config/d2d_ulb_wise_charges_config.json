@@ -1,0 +1,79 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2024-09-23 17:08:27.277983",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "column_break_pcdg",
+  "billing_period",
+  "section_break_uqyt",
+  "table_ulvu",
+  "section_break_hcch",
+  "naming_series"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "column_break_pcdg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Yearly",
+   "fieldname": "billing_period",
+   "fieldtype": "Select",
+   "label": "Billing Period",
+   "options": "\nMonthly\nYearly"
+  },
+  {
+   "fieldname": "section_break_uqyt",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "table_ulvu",
+   "fieldtype": "Table",
+   "options": "D2D ULB Charges Child"
+  },
+  {
+   "fieldname": "section_break_hcch",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "D2DCC-"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-09-23 17:21:14.235770",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Ulb wise charges config",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,203 @@
+
+{% set d22_conn = frappe.get_doc("D2D Connection",doc.d2did) if doc.d2did else None %}
+{% set ulb = frappe.get_doc("ULB", doc.ulb) if doc.d2did else None %}
+<style type="text/css">
+    .d2d-watermark-container {
+        position: relative;
+        background-image: url('/assets/door_to_door/images/logo.png');
+        background-size: 300px;
+        background-repeat: no-repeat;
+        background-position: center;
+        opacity: 1;
+        z-index: 1;
+    }
+  
+    .d2d-watermark-overlay {
+        position: relative;
+        z-index: 2;
+        background-color: rgba(255, 255, 255, 0.8);
+        padding: 10px;
+    }
+  </style>
+  <div class="d2d-watermark-container">
+    <div class="d2d-watermark-overlay">
+  <div  style=" padding: 10px;font-family: 'Noto Sans Devanagari', sans-serif;page-break-inside: avoid;margin-bottom: 40px; border: 2px solid black; padding: 20px; border-radius: 5px;">  
+
+    <div style="display: flex;width: 100%;box-sizing: border-box;align-items: center;justify-content: center;text-align: center;height: 80px;margin: 10px 0;">
+        <img src="/assets/door_to_door/images/logo.png" alt="Logo" style=" max-width: 80px;height: auto;">
+    </div>
+<!-- <h2 style="text-align:center;"></h2> -->
+<tr>
+
+<th colspan="13" style="text-align:center; border-right: 2px solid black;">
+<!-- <<h1 tyle="text-align:center; solid black;">{{ulb.ulb_name}}</h1> -->
+<center><h6 style="text-align: center; font-size: 1em;">{{ ulb.ulb_name if ulb.ulb_name else '' }}</h6></center>
+<h5 style="text-align:center;">(Under Section 174 of the Madhya Pradesh Municipal Corporation Act, 1956)</h5>
+<h5 style="text-align:center;font-weight: bold;">{{_("Demand Notice")}}</h5>
+</th>
+
+</tr>
+<tr>
+
+<th colspan="13" style="text-align: center; padding: 10px; border: none;">
+    <div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+        <table style="border: none; width: 100%; border-collapse: collapse;">
+            <tr>
+                <th colspan="13" style="text-align: center; padding: 10px; border: none; margin-bottom: 40px;font-size: 10px;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+                        <table style="border: none; width: 100%; border-collapse: collapse;">
+                            <tr>
+                                <td style="text-align: left; border: none; padding: 0;">
+                                    <h5 style="margin: 0; font-size: 10px; font-weight: bold;">{{_("Bill Number")}}: {{doc.name}}</h5>
+                                </td>
+                                <td style="text-align: right; border: none; padding: 0;">
+                                    <h5 style="margin: 0; font-size: 10px; font-weight: bold;">{{_("Solid Waste User Fee Bill")}}</h5>
+                                </td>
+                                <td style="text-align: right; border: none; padding: 0;">
+                                    <h5 style="margin: 0; font-size: 10px; font-weight: bold;">{{_("Account Opening Date")}}:  {{ d22_conn.creation.strftime('%d-%m-%Y') if d22_conn.creation else '' }}</h5>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                </th>
+            </tr>
+        </table>
+    </div>
+</th>
+
+</tr>
+<table style="border: 1px solid black; border-collapse: collapse; width: 100%; font-size: 10px; margin-top: 20px; margin-bottom: 20px;">
+    <tr>
+<th style="border: 1px solid black; padding: 8px; text-align: left;">{{_("Connection Number")}}/
+                {{_("New")}}</th>
+<td colspan="4"style="border: 1px solid black; padding: 8px; text-align: left;font-size: 10px;">{{doc.d2did if doc.d2did else ''}}</td>
+<th style="border: 1px solid black; padding: 8px; text-align: left;font-size: 10px;">{{_("Bill Date")}}</th>
+<td colspan="3"style="border: 1px solid black; padding: 8px; text-align: left;font-size: 10px;">{{doc.bill_date.strftime('%d-%m-%Y') if doc.bill_date else ''}} </td>
+<th style="border: 1px solid black; padding: 8px; text-align: left;font-size: 10px;">{{_("Last Date")}}</th>
+<td colspan="3"style="border: 1px solid black; padding: 8px; text-align: left;font-size: 10px;">{{doc.due_date.strftime('%d-%m-%Y') if doc.due_date else ''}}</td>
+</tr>
+<tr>
+<th style="border: 1px solid black; padding: 8px; text-align: left;font-size: 10px;">{{_("Old Pin Number")}}</th>
+<!-- <td colspan="4">{{doc.old_door_to_door_id1 if doc.old_door_to_door_id1 else ''}}</td> -->
+<td colspan="4"style="border: 1px solid black; padding: 8px; text-align: left;font-size: 10px;">{{doc.oldid if doc.oldid else ''}}</td>
+<th style="border: 1px solid black; padding: 8px; text-align: left;font-size: 10px;">{{_("Zone/Ward")}}</th>
+<td colspan="3"style="border: 1px solid black; padding: 8px; text-align: left;font-size: 10px;">{{doc.zzone if doc.zzone else ''}} / {{doc.ward if doc.ward else ''}}</td>
+<th style="border: 1px solid black; padding: 8px; text-align: left;font-size: 10px;">{{_("Current Billing Period")}}</th>
+<td colspan="3"style="border: 1px solid black; padding: 8px; text-align: left;font-size: 10px;">{{doc.ass_year if doc.ass_year else ''}}</td>
+
+</tr>
+</table>
+<tr>
+<th colspan="13" style="text-align:center; border-right: 2px solid black;">
+<h5 style="text-align:left;"></h5>
+</th>
+</tr>
+<th colspan="13" style="text-align:center; border-right: 2px solid black; padding: 10px; border: 2px solid black;">
+<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+  
+ <h5 style="margin: 0; text-align: center;font-size: 10px;">{{d22_conn.applicant_name_in_english if d22_conn.applicant_name_in_english else '' }}</h5>
+ <h5 style="margin: 0; text-align: center;font-size: 10px;">        {{d22_conn.colony if d22_conn.colony else ''}}</h5>
+ <h5 style="margin: 0; text-align: right;font-size: 10px;">{{_("Mobile Number")}}: {{d22_conn.mobile_number if d22_conn.mobile_number else ''}}</h5>
+
+</div>
+</th>
+<tr>
+<th colspan="13" style="text-align:center; border-right: 2px solid black;">
+<h5 style="text-align:center;"></h5>
+</th>
+</tr>
+
+<th colspan="13" style="text-align:center; border-right: 2px solid black; padding: 10px; border: 2px solid black;">
+<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+<h5 style="margin: 0; text-align: center;"></h5>
+<h5 style="margin: 0; text-align: center;"></h5>
+<h5 style="margin: 0; text-align: right;"></h5>
+</div>
+</th>
+
+<table style="border: 1px solid black; border-collapse: collapse; width: 100%; font-size: 10px;">
+    <tr>
+
+      <th style="border: 1px solid black; padding: 8px; text-align: left; " colspan="2">{{ _("Item") }}</th>
+      <th style="border: 1px solid black; padding: 8px; text-align: left; ">{{ _("Last Due Amount") }}</th>
+      <th style="border: 1px solid black; padding: 8px; text-align: left; ">{{doc.arrear_fees if doc.arrear_fees else '0.0'}}</th>
+    </tr>
+    <tr>
+        <th style="border: 1px solid black; padding: 8px; text-align: left;">{{ _("Fees") }}</th>
+        <th style="border: 1px solid black; padding: 8px; text-align: left;">{{doc.fees_amount|default(0)}}</th> <!-- Merge 2nd, 3rd, and 4th rows for second column -->
+        <th style="border: 1px solid black; padding: 8px; text-align: left;">{{_("Total Amount Payable by Due Date")}} <br> {{_("Current Due Amount")}}</th>
+        <td style="border: 1px solid black; padding: 8px; text-align: left;">{{ (doc.fees_amount | float | default(0)) + (doc.arrear_fees | float | default(0)) }}</td>
+    </tr>
+    <tr>
+        <td style="border: 1px solid black; padding: 8px; text-align: left;" ><strong>{{ _("Current Due Amount") }}</strong></td>
+        <td style="border: 1px solid black; padding: 8px; text-align: left;">{{ (doc.fees_amount | float | default(0)) + (doc.arrear_fees | float | default(0)) }}</td>
+        <td style="border: 1px solid black; padding: 8px; text-align: left;"><strong>{{ _("Last Due Date") }}</strong></td>
+        <td style="border: 1px solid black; padding: 8px; text-align: left;">{{ doc.due_date.strftime('%d-%m-%Y') if doc.due_date else '' }}</td>
+    </tr>
+</table>
+
+ 
+<p style="font-size: 10px;"> 1.Pay the bill before the last due date, otherwise. Under Section 174/175 of the Municipal Act 1956 </p>
+<p style="font-size: 10px;"> 2.If the payment of the above bill has been deposited by you in the corporation fund, then the said bill will be canceled.</p>
+<p style="font-size: 10px;"> 3.It is requested that you must provide your mobile number at the time of payment, so that you will receive payment information through.</p>
+<p style="font-size: 10px;"> 4.Payment of bills of all types of taxes/service charges can be made at the cash counter of Municipal Corporation/Council/Municipality or at the office of Assistant Revenue Inspector.</p>
+<h4 style="text-align: right; margin-right: 20px;font-size: 10px;">{{_("Commissioner")}}</h4>
+<h4 style="text-align: right; margin-right: 10px;font-size: 10px;">{{ulb.ulb_name if ulb.ulb_name else ''}}</h4>
+
+<th colspan="13" style="text-align:center; border-right: 2px solid black; padding: 10px; border: 2px solid black;">
+<p>---------------------------------------------------------------------------------------------------------------------</p>
+<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+<h5 style="margin: 0; text-align: center;font-size: 10px;">{{ulb.ulb_name if ulb.ulb_name else ''}}</h5>
+<h5 style="margin: 0; text-align: center;"></h5>
+<h5 style="margin: 0; text-align: right;font-size: 10px;">{{_("Office copy")}}</h5>
+</div>
+</th>
+<br>
+</th>
+<th colspan="13" style="text-align:center; border-right: 2px solid black; padding: 10px; border: 2px solid black;">
+<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+<h5 style="margin: 0; text-align: center;"></h5>
+<h5 style="margin: 0; text-align: center;font-size: 10px;">{{d22_conn.applicant_name_in_english if d22_conn.applicant_name_in_english else '' }}</h5>
+<h5 style="margin: 0; text-align: right;font-size: 10px;">{{_("Mobile Number")}}:  {{d22_conn.mobile_number if d22_conn.mobile_number else ''}}</h5>
+</div>
+</th>
+<br>
+<th colspan="13" style="text-align:center; border-right: 2px solid black; padding: 10px; border: 2px solid black;">
+<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+<h5 style="margin: 0; text-align: center;"></h5>
+<h5 style="margin: 0; text-align: center;"></h5>
+<h5 style="margin: 0; text-align: right;font-size: 10px;">{{_("Connection Number")}}: {{doc.d2did if doc.d2did else ''}}</h5>
+</div>
+</th>
+<br>
+<th colspan="13" style="text-align:center; border-right: 2px solid black; padding: 10px; border: 2px solid black;">
+<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+<h5 style="margin: 0; text-align: left;"></h5>
+<h5 style="margin: 0; text-align: center;"></h5>
+<h5 style="margin: 0; text-align: right;"></h5>
+</div>
+</th>
+<table style="border: 1px solid black; width: 100%; border-collapse: collapse; font-size: 10px;">
+    <tr>
+        <td colspan="3" style="text-align: center; padding: 8px; border: 1px solid black;">
+            <strong>{{ _("Last Due Date") }}</strong>
+        </td>
+        <td colspan="3" style="text-align: center; padding: 8px; border: 1px solid black;">
+            <strong>{{ _("Total Amount Payable by Due Date") }}</strong>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="3" style="text-align: center; padding: 8px; border: 1px solid black;">
+            {{doc.due_date.strftime('%d-%m-%Y') if doc.due_date else ''}}
+        </td>
+        <td colspan="3" style="text-align: center; padding: 8px; border: 1px solid black;">
+            {{ (doc.fees_amount | float | default(0)) + (doc.arrear_fees | float | default(0)) }}
+        </td>
+    </tr>
+</table>
+
+</div>
+
+</div>
+
+</div>

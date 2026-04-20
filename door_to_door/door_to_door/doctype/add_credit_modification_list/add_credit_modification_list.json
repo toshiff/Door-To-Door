@@ -1,0 +1,110 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-09-26 23:07:17.576147",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "year",
+  "month",
+  "receipt_date",
+  "fees_amount",
+  "doc_type",
+  "book_number",
+  "receipt_number",
+  "total_amount",
+  "remark",
+  "door_to_door_id",
+  "doc_number"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "fieldname": "year",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Year",
+   "options": "Fiscal Year"
+  },
+  {
+   "columns": 1,
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Month",
+   "options": "Apr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nJan\nFeb\nMar"
+  },
+  {
+   "columns": 2,
+   "fieldname": "total_amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Total Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Remark"
+  },
+  {
+   "fieldname": "door_to_door_id",
+   "fieldtype": "Data",
+   "label": "Door To Door ID"
+  },
+  {
+   "columns": 1,
+   "fieldname": "receipt_date",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Receipt Date",
+   "options": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31"
+  },
+  {
+   "columns": 1,
+   "fieldname": "book_number",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Book Number",
+   "length": 25
+  },
+  {
+   "fieldname": "receipt_number",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Receipt Number",
+   "length": 25
+  },
+  {
+   "fieldname": "doc_type",
+   "fieldtype": "Data",
+   "label": "Document Type"
+  },
+  {
+   "fieldname": "doc_number",
+   "fieldtype": "Int",
+   "label": "Document Number"
+  },
+  {
+   "fieldname": "fees_amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Fees Amount",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-12-09 18:22:04.072084",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "Add Credit Modification List",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

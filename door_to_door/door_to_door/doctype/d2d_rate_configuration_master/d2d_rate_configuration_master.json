@@ -1,0 +1,85 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2024-09-23 13:03:47.737107",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "billing_period",
+  "column_break_kbti",
+  "type",
+  "naming_series",
+  "section_break_ksiy",
+  "table_zeym"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "column_break_kbti",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "type",
+   "fieldtype": "Data",
+   "label": "Type"
+  },
+  {
+   "default": "RCF-",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Naming Series",
+   "options": "RCF-"
+  },
+  {
+   "fieldname": "billing_period",
+   "fieldtype": "Link",
+   "label": "Billing Period",
+   "options": "D2D Billing Period Mapping"
+  },
+  {
+   "fieldname": "section_break_ksiy",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "table_zeym",
+   "fieldtype": "Table",
+   "options": "Rate Config Child"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-01-03 12:24:21.391043",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Rate Configuration Master",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

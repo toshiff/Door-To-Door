@@ -1,0 +1,602 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2024-08-26 18:21:01.257748",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "tab_2_tab",
+  "buttons",
+  "section_break_ozot",
+  "uld_name1",
+  "old_property_id1",
+  "ward1",
+  "connection_size",
+  "aadhar_number",
+  "column_break_yuzh",
+  "d2d_id",
+  "usage_sub_type",
+  "zone1",
+  "usage_factor",
+  "gst_number",
+  "column_break_auob",
+  "old_door_to_door_id1",
+  "consumer_name1",
+  "colony1",
+  "mobile_number1",
+  "email",
+  "column_break_iwgm",
+  "property_id1",
+  "address1",
+  "connection_type",
+  "samgara_id",
+  "update",
+  "payment_types_section",
+  "partial_payment",
+  "column_break_tepm",
+  "advance_payment",
+  "column_break_hacu",
+  "column_break_oyiv",
+  "current_month_amount_detail_section",
+  "current_fees_column",
+  "fees_amount_view",
+  "column_break_mvbt",
+  "arrear_fees_view",
+  "column_break_clzh",
+  "total_payment",
+  "penalty_view",
+  "column_break_yupl",
+  "advance_amount",
+  "advance_and_total_payment_section",
+  "amount",
+  "column_break_pztv",
+  "advance",
+  "column_break_ctpo",
+  "fiscal_year",
+  "column_break_lhcb",
+  "payment_method_section",
+  "cash",
+  "tax_code",
+  "column_break_lqid",
+  "cheque",
+  "tax_name",
+  "column_break_fftd",
+  "pos",
+  "column_break_kdex",
+  "upi",
+  "section_break_xvft",
+  "cdate",
+  "pos_reference_number",
+  "payment_id",
+  "column_break_nlps",
+  "cnumber",
+  "bank_name_pos",
+  "payment_url",
+  "column_break_kmtt",
+  "account_holder_name",
+  "transcation_date",
+  "column_break_rhor",
+  "bank_name",
+  "last_4_digits_of_card",
+  "section_break_jfrg",
+  "remark",
+  "delete_bill_payment_receipt",
+  "status",
+  "column_break_immn",
+  "column_break_ltqb",
+  "bottom_buttons_section",
+  "naming_series",
+  "has_issues",
+  "column_break_khof",
+  "bottom_buttons"
+ ],
+ "fields": [
+  {
+   "fieldname": "tab_2_tab",
+   "fieldtype": "Tab Break",
+   "label": "Consumer Details"
+  },
+  {
+   "fieldname": "uld_name1",
+   "fieldtype": "Read Only",
+   "label": "ULB",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_property_id1",
+   "fieldtype": "Read Only",
+   "label": "OLD Property ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "zone1",
+   "fieldtype": "Read Only",
+   "label": "Zone",
+   "read_only": 1
+  },
+  {
+   "fieldname": "usage_factor",
+   "fieldtype": "Read Only",
+   "label": "Usage Factor",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mobile_number1",
+   "fieldtype": "Data",
+   "label": "Mobile Number"
+  },
+  {
+   "fieldname": "column_break_yuzh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ward1",
+   "fieldtype": "Read Only",
+   "label": "Ward",
+   "read_only": 1
+  },
+  {
+   "fieldname": "samgara_id",
+   "fieldtype": "Data",
+   "label": "Samgara ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_auob",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "old_door_to_door_id1",
+   "fieldtype": "Read Only",
+   "label": "OLD Door to Door ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "consumer_name1",
+   "fieldtype": "Read Only",
+   "label": "Consumer Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "colony1",
+   "fieldtype": "Read Only",
+   "label": "Colony",
+   "read_only": 1
+  },
+  {
+   "fieldname": "aadhar_number",
+   "fieldtype": "Data",
+   "label": "Aadhar Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_iwgm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "property_id1",
+   "fieldtype": "Read Only",
+   "label": "Property ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "address1",
+   "fieldtype": "Read Only",
+   "label": "Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Read Only",
+   "label": "Connection Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "description": "Mobile/Email/Aadhar/Samagra",
+   "fieldname": "update",
+   "fieldtype": "Button",
+   "label": "Update"
+  },
+  {
+   "fieldname": "current_month_amount_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Fees and Arrear Details"
+  },
+  {
+   "fieldname": "current_fees_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_mvbt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_clzh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "payment_types_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Types"
+  },
+  {
+   "default": "0",
+   "fieldname": "partial_payment",
+   "fieldtype": "Check",
+   "label": "Partial Payment",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_tepm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "advance_payment",
+   "fieldtype": "Check",
+   "label": "Advance Payment",
+   "read_only": 1
+  },
+  {
+   "fieldname": "advance_and_total_payment_section",
+   "fieldtype": "Section Break",
+   "label": "Advance and Total Payment"
+  },
+  {
+   "depends_on": "eval:doc.advance_payment==1",
+   "fieldname": "advance",
+   "fieldtype": "Data",
+   "label": "Advance",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ctpo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_payment",
+   "fieldtype": "Data",
+   "label": "Total Balance",
+   "read_only": 1
+  },
+  {
+   "fieldname": "payment_method_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Method"
+  },
+  {
+   "default": "0",
+   "fieldname": "cash",
+   "fieldtype": "Check",
+   "label": "Cash"
+  },
+  {
+   "fieldname": "column_break_lqid",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "cheque",
+   "fieldtype": "Check",
+   "label": "Cheque"
+  },
+  {
+   "default": "0",
+   "fieldname": "pos",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "POS"
+  },
+  {
+   "default": "0",
+   "fieldname": "upi",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "UPI"
+  },
+  {
+   "fieldname": "section_break_xvft",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_fftd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_kdex",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_nlps",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.pos == '1'",
+   "fieldname": "pos_reference_number",
+   "fieldtype": "Data",
+   "label": "POS reference number",
+   "mandatory_depends_on": "eval:doc.pos==1"
+  },
+  {
+   "fieldname": "column_break_kmtt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.cheque == '1'",
+   "fieldname": "account_holder_name",
+   "fieldtype": "Data",
+   "label": "Account Holder Name",
+   "mandatory_depends_on": "eval:doc.cheque==1"
+  },
+  {
+   "fieldname": "column_break_rhor",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.cheque == '1'",
+   "fieldname": "bank_name",
+   "fieldtype": "Data",
+   "label": "Bank Name",
+   "mandatory_depends_on": "eval:doc.cheque==1"
+  },
+  {
+   "depends_on": "eval:doc.upi == '1'",
+   "fieldname": "payment_id",
+   "fieldtype": "Data",
+   "label": "Payment ID",
+   "mandatory_depends_on": "eval:doc.upi==1"
+  },
+  {
+   "depends_on": "eval:doc.pos == '1'",
+   "fieldname": "bank_name_pos",
+   "fieldtype": "Data",
+   "label": "Bank Name",
+   "mandatory_depends_on": "eval:doc.pos==1"
+  },
+  {
+   "depends_on": "eval:doc.upi == '1'",
+   "fieldname": "payment_url",
+   "fieldtype": "Data",
+   "label": "Payment URL",
+   "mandatory_depends_on": "eval:doc.upi==1"
+  },
+  {
+   "depends_on": "eval:doc.pos == '1'",
+   "fieldname": "transcation_date",
+   "fieldtype": "Date",
+   "label": "Transcation Date",
+   "mandatory_depends_on": "eval:doc.pos==1"
+  },
+  {
+   "depends_on": "eval:doc.pos == '1'",
+   "fieldname": "last_4_digits_of_card",
+   "fieldtype": "Data",
+   "label": "Last 4 digits of card",
+   "mandatory_depends_on": "eval:doc.pos==1"
+  },
+  {
+   "fieldname": "section_break_jfrg",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Remark",
+   "reqd": 1
+  },
+  {
+   "fieldname": "connection_size",
+   "fieldtype": "Data",
+   "label": "Connection Size",
+   "read_only": 1
+  },
+  {
+   "fieldname": "gst_number",
+   "fieldtype": "Data",
+   "label": "GST Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "usage_sub_type",
+   "fieldtype": "Data",
+   "label": "Usage Sub Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "fees_amount_view",
+   "fieldtype": "Data",
+   "label": "Fees Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "penalty_view",
+   "fieldtype": "Read Only",
+   "hidden": 1,
+   "label": "Penalty"
+  },
+  {
+   "fieldname": "d2d_id",
+   "fieldtype": "Data",
+   "label": "Door to Door ID",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.cheque == '1'",
+   "fieldname": "cdate",
+   "fieldtype": "Date",
+   "label": "Cheque and issue date",
+   "mandatory_depends_on": "eval:doc.cheque==1"
+  },
+  {
+   "depends_on": "eval:doc.cheque == '1'",
+   "fieldname": "cnumber",
+   "fieldtype": "Data",
+   "label": "Cheque Number",
+   "mandatory_depends_on": "eval:doc.cheque==1"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Series",
+   "options": "D2D-CD-"
+  },
+  {
+   "fieldname": "arrear_fees_view",
+   "fieldtype": "Data",
+   "label": "Arrear  Amount",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "delete_bill_payment_receipt",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Delete Bill Payment Receipt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Status",
+   "options": "Pending\nConfirmed\nBounced"
+  },
+  {
+   "fieldname": "buttons",
+   "fieldtype": "HTML"
+  },
+  {
+   "fieldname": "section_break_ozot",
+   "fieldtype": "Section Break",
+   "label": "Consumer Details"
+  },
+  {
+   "fieldname": "bottom_buttons_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "bottom_buttons",
+   "fieldtype": "HTML"
+  },
+  {
+   "fieldname": "column_break_pztv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "tax_code",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Tax Code"
+  },
+  {
+   "fieldname": "tax_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Tax Name"
+  },
+  {
+   "fieldname": "column_break_hacu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_oyiv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_immn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ltqb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_khof",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Enter Payment Amount",
+   "precision": "0"
+  },
+  {
+   "fieldname": "fiscal_year",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Fiscal Year",
+   "options": "Fiscal Year"
+  },
+  {
+   "fieldname": "column_break_yupl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_lhcb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "has_issues",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Has Issues",
+   "read_only": 1
+  },
+  {
+   "fieldname": "advance_amount",
+   "fieldtype": "Float",
+   "label": "Advance",
+   "read_only": 1
+  }
+ ],
+ "hide_toolbar": 1,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-02-06 11:17:46.918637",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "Cash Desk",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "D2D Clerk",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D Administrator",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "export": 1,
+   "read": 1,
+   "role": "D2D HOD",
+   "select": 1,
+   "share": 1
+  },
+  {
+   "export": 1,
+   "read": 1,
+   "role": "D2D CMO",
+   "select": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

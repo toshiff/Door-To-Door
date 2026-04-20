@@ -1,0 +1,227 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-11-12 18:54:54.686165",
+  "name": "Forwarded by L1",
+  "style": "Success",
+  "workflow_state_name": "Forwarded by L1"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-13 14:44:39.226166",
+  "name": "Returned L2",
+  "style": "",
+  "workflow_state_name": "Returned L2"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-12 14:40:08.955615",
+  "name": "Returned",
+  "style": "",
+  "workflow_state_name": "Returned"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-12 14:39:21.902886",
+  "name": "Inspection Done/Demand Generated",
+  "style": "",
+  "workflow_state_name": "Inspection Done/Demand Generated"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-12 14:39:30.624104",
+  "name": "Payment Collected",
+  "style": "",
+  "workflow_state_name": "Payment Collected"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-13 13:25:14.739311",
+  "name": "Document Verification Failed",
+  "style": "Danger",
+  "workflow_state_name": "Document Verification Failed"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-13 13:25:55.452198",
+  "name": "Payment Verification Failed",
+  "style": "Danger",
+  "workflow_state_name": "Payment Verification Failed"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-13 13:25:55.552230",
+  "name": "Site Verification Failed",
+  "style": "Danger",
+  "workflow_state_name": "Site Verification Failed"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-13 13:25:30.277837",
+  "name": "Payment Verification",
+  "style": "Info",
+  "workflow_state_name": "Payment Verification"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-13 11:52:56.836675",
+  "name": "Site Verification",
+  "style": "Info",
+  "workflow_state_name": "Site Verification"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-13 11:52:44.728733",
+  "name": "Reviewed",
+  "style": "Info",
+  "workflow_state_name": "Reviewed"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-13 13:27:45.726024",
+  "name": "Pending",
+  "style": "Info",
+  "workflow_state_name": "Pending"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-13 13:25:55.505255",
+  "name": "Rejected L2",
+  "style": "Danger",
+  "workflow_state_name": "Rejected L2"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-13 13:25:55.491021",
+  "name": "Rejected L1",
+  "style": "Danger",
+  "workflow_state_name": "Rejected L1"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-13 13:25:55.475957",
+  "name": "Rejected",
+  "style": "Danger",
+  "workflow_state_name": "Rejected"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-13 13:25:55.520146",
+  "name": "Rejected L3",
+  "style": "Danger",
+  "workflow_state_name": "Rejected L3"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-13 13:25:55.539261",
+  "name": "Rejected L4",
+  "style": "Danger",
+  "workflow_state_name": "Rejected L4"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-13 13:24:09.303716",
+  "name": "Approved L2",
+  "style": "Success",
+  "workflow_state_name": "Approved L2"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-13 11:53:30.586190",
+  "name": "Approved L1",
+  "style": "Success",
+  "workflow_state_name": "Approved L1"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-13 13:24:26.145999",
+  "name": "Approved L4",
+  "style": "Success",
+  "workflow_state_name": "Approved L4"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-13 13:24:13.496170",
+  "name": "Approved L3",
+  "style": "Success",
+  "workflow_state_name": "Approved L3"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-13 13:12:55.866184",
+  "name": "Under Review",
+  "style": "Info",
+  "workflow_state_name": "Under Review"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-13 13:25:00.261299",
+  "name": "Document Verification",
+  "style": "Info",
+  "workflow_state_name": "Document Verification"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-13 13:23:56.806960",
+  "name": "Approved",
+  "style": "Success",
+  "workflow_state_name": "Approved"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-10-01 18:56:45.653187",
+  "name": "Document Verified",
+  "style": "Success",
+  "workflow_state_name": "Document Verified"
+ }
+]

@@ -1,0 +1,261 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:CR-{#####}",
+ "creation": "2024-09-26 15:54:08.220285",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "docnumber",
+  "oldid",
+  "year_ass",
+  "amount",
+  "tax_code",
+  "tax_name",
+  "receipt_no",
+  "receipt_date",
+  "remark",
+  "column_break_prlh",
+  "d2did",
+  "ulb",
+  "zmonth",
+  "ward",
+  "posting_date",
+  "posting_time",
+  "posted_by",
+  "type",
+  "advances_recieved_section",
+  "advance_amount",
+  "balance_credit",
+  "column_break_jrir",
+  "remaining_advance",
+  "cleared",
+  "deletion_or_reversal_section",
+  "delete_credit",
+  "del_status",
+  "del_remark",
+  "naming_series",
+  "column_break_hazf",
+  "del_reason"
+ ],
+ "fields": [
+  {
+   "fieldname": "docnumber",
+   "fieldtype": "Int",
+   "label": "Doc Number",
+   "length": 25
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Amount"
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date"
+  },
+  {
+   "fieldname": "posting_time",
+   "fieldtype": "Time",
+   "label": "Posting Time"
+  },
+  {
+   "fieldname": "posted_by",
+   "fieldtype": "Data",
+   "label": "Posted By"
+  },
+  {
+   "fieldname": "tax_code",
+   "fieldtype": "Data",
+   "label": "Tax Code"
+  },
+  {
+   "fieldname": "tax_name",
+   "fieldtype": "Data",
+   "label": "Tax Name"
+  },
+  {
+   "fieldname": "del_status",
+   "fieldtype": "Data",
+   "label": "Del Status"
+  },
+  {
+   "fieldname": "receipt_no",
+   "fieldtype": "Data",
+   "label": "Receipt No"
+  },
+  {
+   "fieldname": "receipt_date",
+   "fieldtype": "Int",
+   "label": "Receipt Date"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "label": "Remark"
+  },
+  {
+   "fieldname": "del_reason",
+   "fieldtype": "Data",
+   "label": "Del Reason"
+  },
+  {
+   "fieldname": "del_remark",
+   "fieldtype": "Small Text",
+   "label": "Del Remark"
+  },
+  {
+   "fieldname": "d2did",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "D2D ID",
+   "options": "D2D Connection"
+  },
+  {
+   "fieldname": "oldid",
+   "fieldtype": "Data",
+   "label": "Door To Door Old ID"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "year_ass",
+   "fieldtype": "Link",
+   "label": "Assessment Year",
+   "options": "Fiscal Year"
+  },
+  {
+   "fieldname": "zmonth",
+   "fieldtype": "Select",
+   "label": "Month",
+   "options": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12"
+  },
+  {
+   "default": "0",
+   "fieldname": "delete_credit",
+   "fieldtype": "Check",
+   "label": "Delete Credit"
+  },
+  {
+   "fieldname": "column_break_prlh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "deletion_or_reversal_section",
+   "fieldtype": "Section Break",
+   "label": "Deletion or reversal "
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Naming Series"
+  },
+  {
+   "fieldname": "column_break_hazf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "advances_recieved_section",
+   "fieldtype": "Section Break",
+   "label": "Advances Recieved"
+  },
+  {
+   "fieldname": "advance_amount",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Settled Advance Amount"
+  },
+  {
+   "fieldname": "column_break_jrir",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "remaining_advance",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Remaining Advance"
+  },
+  {
+   "default": "0",
+   "fieldname": "cleared",
+   "fieldtype": "Check",
+   "label": "Cleared"
+  },
+  {
+   "fieldname": "type",
+   "fieldtype": "Select",
+   "label": "Entry Type",
+   "options": "\nCM\nPayment"
+  },
+  {
+   "fieldname": "balance_credit",
+   "fieldtype": "Float",
+   "label": "Balance Credit"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-12-26 11:53:36.055561",
+ "modified_by": "Administrator",
+ "module": "Door To Door",
+ "name": "D2D Credit Master",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D Administrator",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D CMO",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "role": "D2D HOD",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "D2D Clerk",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

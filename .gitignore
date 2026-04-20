@@ -1,0 +1,9 @@
+.DS_Store
+*.pyc
+*.egg-info
+*.swp
+tags
+node_modules
+__pycache__
+door_to_door/public/dist/js/d2d.bundle.*.js
+door_to_door/public/dist/js/d2d.bundle.*.js.map
